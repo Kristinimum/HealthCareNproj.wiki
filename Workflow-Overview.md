@@ -21,9 +21,11 @@ Developers initiated local environments to with AWS Configuration following thes
 ![MicrosoftTeams-image (4)](https://github.com/Kristinimum/HealthCareNproj/assets/126536824/5a889b81-7c86-45a3-a978-534624722ab1)
 ![MicrosoftTeams-image (5)](https://github.com/Kristinimum/HealthCareNproj/assets/126536824/faa9c157-1385-40c6-b28e-25ddef4c614c)
 
-**Static S3 Website Configuration:** Once changes are implemented and tested locally, they are pushed to the development branch on GitHub. Configuration files for the static S3 website are updated to reflect these changes.
 
 ***
+
+**Static S3 Website Configuration:** Once changes are implemented and tested locally, they are pushed to the development branch on GitHub. Configuration files for the static S3 website are updated to reflect these changes.
+
 
 **CI/CD Pipeline Execution:** With changes pushed to the development branch, the CI/CD pipeline is triggered automatically. The pipeline, configured using AWS CodePipeline, retrieves the latest code from GitHub, runs automated tests, and deploys the changes to the development environment for further testing.
 
