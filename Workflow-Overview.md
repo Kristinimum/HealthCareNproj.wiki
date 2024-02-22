@@ -1,5 +1,5 @@
 ## Workflow Overview
-<a name="section-1"></a>
+<a name="workflow overview"></a>
 
 The workflow for the HealthCare North website modernization project follows a structured process designed to ensure efficient development, testing, and deployment of changes to the website infrastructure. Below is an overview of the key steps in the workflow:
 ![MicrosoftTeams-image (1)](https://github.com/Kristinimum/HealthCareNproj/assets/126536824/0650723f-e0a8-41b3-8cb6-6d2d2f6ca8a7)
