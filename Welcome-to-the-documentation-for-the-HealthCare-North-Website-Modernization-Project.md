@@ -112,19 +112,17 @@ One team member was unavailable for the duration of the project's future, necess
 Additionally, while reviewing [existing Terraform documentation,](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/s3_bucket_website_configuration) it came to our attention that the standard **aws_s3_bucket resource** couldn't be utilized. Instead, we discovered that the **aws_s3_bucket_website_configuration** was the correct choice. 
 
 ### **Third Day:**
-Customer took the initiative to update permissions, allowing us to view the permissions associated with our IAM Group. This update proved invaluable as it enabled us to double-check permissions, helping us differentiate between permission-related issues and other errors. Notably, certain policies remain set at the OU level, potentially contributing to hidden permission-related issues not apparent in the IAM Group policy.
-
-Furthermore, we realized the importance of utilizing VS Code whenever possible, as the Cloud9 IDE was not enabled in the sandbox environment.
+Customer took the initiative to update permissions, allowing us to view the permissions associated with our IAM Group. This update proved invaluable as it enabled us to double-check permissions, helping us differentiate between permission-related issues and other errors. Notably, certain policies remain set at the OU level, potentially contributing to hidden permission-related issues not apparent in the IAM Group policy. Furthermore, we realized the importance of utilizing VS Code whenever possible, as the Cloud9 IDE was not enabled in the sandbox environment.
 
 Corey made an attempt to link our GitHub repository to CodePipeline through the console. However, when trying v2 for the Source Provider, an error was encountered.
 
 ![Corey Error](https://github.com/Kristinimum/HealthCareNproj/assets/126536824/337f5186-0d52-4727-b43a-e1ce105c1625)
-It was discovered that trying GitHub v1 first might be a viable approach to evaluate its functionality.
+**Error Resolution:** Discovered that trying GitHub v1 first might be a viable approach to evaluate its functionality.
 
 ### **Fourth Day:**
 Unfortunately, a team member notified our shift lead they would no longer available for the duration of the project's future. However there wasn't a need to redistribute assignments, due to lack of follow through on their part. Additionally, it is imperative to note that after configuring Multi-Factor Authentication (MFA) for our users, it is essential to log out of the console, log back in, and proceed with configuring the Command Line Interface (CLI).
 
-During our exploration, Angel encountered the challenge of testing the test index.html file by directly pasting the URL into a browser. Instead of rendering as a webpage within the browser window, the file would download. However, running the command **curl <s3-domain>** continued to display the contents of the test index.html file.
+During our exploration Angel, encountered the challenge of testing the test index.html file by directly pasting the URL into a browser. Instead of rendering as a webpage within the browser window, the file would download. However, running the command **curl <s3-domain>** continued to display the contents of the test index.html file.
 
 
 
@@ -137,8 +135,6 @@ During our exploration, Angel encountered the challenge of testing the test inde
 
 ![Follow Us_ed3](https://github.com/Kristinimum/HealthCareNproj/assets/126536824/bae785b1-7fbc-41d2-ad14-bd888dd0a0af)
 
-**This project was completed by:** _Project Manager:_ Kristin Maxwell **along with POD2 members:** Angel Chaidez, Corey Ducre, Samuel Duncan, James Flermeon, Melissa Foster, Courtney Harris, and Jeremy Reid
-
 * Angel Chaidez- [Project Portfolio](https://medium.com/@angelomarchaidez) [LinkedIn](https://www.linkedin.com/in/angel-chaidez-23722645/)
 * Corey Ducre- [Project Portfolio](https://medium.com/@corey-ducre) [LinkedIn](https://www.linkedin.com/in/corey-ducre/)
 * Samuel Duncan- [Project Portfolio](https://medium.com/@samuel.p.duncan) [LinkedIn](https://www.linkedin.com/in/samuel-p-duncan/)
@@ -148,3 +144,8 @@ During our exploration, Angel encountered the challenge of testing the test inde
 * Kristin Maxwell-[Project Porfolio](https://medium.com/@kristinmaxwell43) [LinkedIn](https://www.linkedin.com/in/kristinmaxwell/)
 * Jeremy Reid- [Project Porfolio](https://medium.com/@jeremyreid757) [LinkedIn](https://www.linkedin.com/in/jeremyreid757/)
 
+**This project was completed by:** _Project Manager:_ Kristin Maxwell **along with POD2 members:** Angel Chaidez, Corey Ducre, Samuel Duncan, James Flermeon, Melissa Foster, Courtney Harris, and Jeremy Reid
+
+**Documentation compiled and written by:**  Melissa Foster and Kristin Maxwell
+
+**Images provided by:** Kristin Maxwell, Samuel Duncan, Corey Ducre, and Melissa Foster
