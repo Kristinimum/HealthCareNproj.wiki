@@ -7,8 +7,6 @@
 
 **Project Setup:** The project begins with the setup of the GitHub repository, where all code and configuration files for the website infrastructure will be stored. Collaborators are granted appropriate permissions to contribute to the project.
 
-![GitHubFlow Diagram](https://github.com/Kristinimum/HealthCareNproj/assets/126536824/a9c4eb3a-7c6d-4731-afda-8d2e5df4cf94)
-
 **Development Environment Setup:** Developers set up their local development environments by cloning the GitHub repository and installing necessary dependencies. They work on feature branches to implement changes and improvements to the website. 
 
 
