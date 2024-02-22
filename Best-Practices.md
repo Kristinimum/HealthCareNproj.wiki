@@ -4,6 +4,8 @@ _**Utilize Terraform**_ for defining and provisioning infrastructure resources. 
 
 _**Use Git for version control and collaboration.**_ Ensure all changes to code, configurations, and infrastructure are tracked, reviewed, and documented in the GitHub repository.
 
+![GitHubFlow Diagram](https://github.com/Kristinimum/HealthCareNproj/assets/126536824/a9c4eb3a-7c6d-4731-afda-8d2e5df4cf94)
+
 _**Adopt a branching strategy such as Gitflow**_ to manage development, testing, and deployment workflows effectively. Use feature branches for development, a development branch for integration and testing, and a master branch for production-ready code.
 
 **Branching Strategy:**
