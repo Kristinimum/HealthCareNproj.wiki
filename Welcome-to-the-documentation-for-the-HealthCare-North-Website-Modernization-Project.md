@@ -118,9 +118,13 @@ Furthermore, we realized the importance of utilizing VS Code whenever possible, 
 
 Corey made an attempt to link our GitHub repository to CodePipeline through the console. However, when trying v2 for the Source Provider, an error was encountered.
 
+![Corey Error](https://github.com/Kristinimum/HealthCareNproj/assets/126536824/337f5186-0d52-4727-b43a-e1ce105c1625)
+It was discovered that trying GitHub v1 first might be a viable approach to evaluate its functionality.
 
+### **Fourth Day:**
+Unfortunately, a team member notified our shift lead they would no longer available for the duration of the project's future. However there wasn't a need to redistribute assignments, due to lack of follow through on their part. Additionally, it is imperative to note that after configuring Multi-Factor Authentication (MFA) for our users, it is essential to log out of the console, log back in, and proceed with configuring the Command Line Interface (CLI).
 
-
+During our exploration, Angel encountered the challenge of testing the test index.html file by directly pasting the URL into a browser. Instead of rendering as a webpage within the browser window, the file would download. However, running the command **curl <s3-domain>** continued to display the contents of the test index.html file.
 
 
 
