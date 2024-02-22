@@ -1,4 +1,7 @@
-Welcome to the documentation for the HealthCare North website modernization project. In this guide, we outline the workflow and best practices for transitioning HealthCare North's website infrastructure to a more cost-effective, efficient, and secure solution on Amazon Web Services (AWS).
+
+# Welcome to the documentation for the HealthCare North website modernization project. 
+
+In this guide, we outline the workflow and best practices for transitioning HealthCare North's website infrastructure to a more cost-effective, efficient, and secure solution on Amazon Web Services (AWS).
 
 **Background**: HealthCare North, a regional hospital, recently faced a significant challenge when their sole cloud engineer departed without leaving any documentation for their cloud environment. This departure left the hospital vulnerable, as their website, a critical channel for patient communication and information dissemination, was hosted on an expensive and high-maintenance traditional cloud server setup.
 
