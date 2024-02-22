@@ -1,7 +1,6 @@
 **Best Practices: Infrastructure as Code (IaC):**
 
 _**Utilize Terraform**_ for defining and provisioning infrastructure resources. This allows for version-controlled, reproducible infrastructure and facilitates easier management and scaling.
-Version Control:
 
 _**Use Git for version control and collaboration.**_ Ensure all changes to code, configurations, and infrastructure are tracked, reviewed, and documented in the GitHub repository.
 
