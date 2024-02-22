@@ -161,6 +161,13 @@ In response, our mentor suggested adding the **getobject action** to the bucket 
 To conclude our fifth day working on the Website Modernization Project for HealthCare North, during a collaborative discussion that evening, 5 team members, comprising the majority of the remaining 8, convened to address the project's timeline. Following a consensus, it was collectively agreed upon to request a one-week extension. Corey proposed the exploration of additional modules he had identified, anticipating their potential alignment with our project requirements to expedite the completion of several remaining stories. Subsequently, the decision was communicated to the remaining 3 team members.
 ![Email to Customer](https://github.com/Kristinimum/HealthCareNproj/assets/126536824/e8ed7f18-00a9-48cb-91ef-f381e8e97c83)
 ### **Sixth Day:**
+A reminder was issued to utilize SCRUM cards, which were initially employed by the team for approximately one day.
+
+Despite this reminder, several team members continued to face challenges with MFA tokens. In response, Sam created instructional images and provided clarification: Terraform operates using the default configuration profile. Working under a temporary profile renders Terraform ineffective for creating resources in the account. To address this, one could potentially change the default profile to the temporary one (not recommended). Alternatively, and as Sam personally recommended, one could modify the credentials in the default profile to the session credentials for the sandbox account. However, it is crucial to ensure that access keys for the personal account are stored elsewhere beforehand, enabling the reversion of the default profile to the personal account later on.
+
+Furthermore, Mel and Sam reviewed the file organization for the **unit_test.py** file. Through testing, they determined that the **unit_test.py** file needed to be placed in the files folder alongside the 'www' files within the Terraform file structure.
+
+![unit_test](https://github.com/Kristinimum/HealthCareNproj/assets/126536824/3e56ae64-4827-4ee2-8feb-5afe4b707820)
 
 ***
 ## Follow Contributors
