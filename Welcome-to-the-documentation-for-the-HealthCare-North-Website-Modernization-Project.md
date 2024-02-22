@@ -47,26 +47,23 @@ By following this workflow, HealthCare North can effectively manage changes to t
 ## Best Practices: Infrastructure as Code (IaC)
 <a name="section-2"></a>
 
-_**Utilize Terraform**_ for defining and provisioning infrastructure resources. This allows for version-controlled, reproducible infrastructure and facilitates easier management and scaling.
+_**Utilize Terraform:**_ Terraform for defining and provisioning infrastructure resources. This allows for version-controlled, reproducible infrastructure and facilitates easier management and scaling. Cost management is a benefit, by the fact that more precise control is over resources is allowed. Auditability is achieved because changes to the infrastructure are recorded. The risk of discrepancies between different environments is also reduced.
 
-
-_**Use Git for version control and collaboration.**_ Ensure all changes to code, configurations, and infrastructure are tracked, reviewed, and documented in the GitHub repository.
+_**Use Git for version control and collaboration:**_ Ensure all changes to code, configurations, and infrastructure are tracked, reviewed, and documented in the GitHub repository. This also enables reverting to previous versions when needed, and furnishes a clear understanding of how the code has been revised. In Git, multiple developers are able to work on the same codebase concurrently.
 
 ![GitHubFlow Diagram_ed](https://github.com/Kristinimum/HealthCareNproj/assets/126536824/aedd1acd-66be-441b-a0cd-8145ed99fc64)
 
-_**Adopt a branching strategy such as Gitflow**_ to manage development, testing, and deployment workflows effectively. Use feature branches for development, a development branch for integration and testing, and a master branch for production-ready code.
+_**Adopt a branching strategy such as Gitflow:**_ Gitflow to manage development, testing, and deployment workflows effectively. Use feature branches for development, a development branch for integration and testing, and a master branch for production- ready code. The isolation of features into separate branches make it simpler to review and implement changes. Stability is achieved by the familiar branch structure, allowing the developers to speed up the work process. In the event a hot fix is needed, GitFlow also supports this feature.
 
-**Branching Strategy:**
+* **Branching Strategy:**
 As stated in the README, GitHub Flow is the branching strategy for this project. The main branch contains the production-ready code. Feature branches will be created and used for developing code. To create a new branch type, 'git checkout -b '. This will create a new branch and switch to the working branch to make code revisions. By creating a branch, you create a space to work without affecting the main branch. Once a Developer is ready to push code to the main branch, they will use a pull request and follow the pull request template in the text window on GitHub. The user will ask one of the other contributors to review the pull request. Once the other contributor confirms the new features are ready to be merged with the main branch, they will approve the pull request. The creator of the feature branch can then delete the feature branch and then confirm the main branch is up to date with 'git status'.
 
-_**Implement a code review process**_ for all changes to the codebase. Peer reviews help identify potential issues, improve code quality, and ensure adherence to coding standards and best practices.
-Continuous Integration (CI):
+_**Implement a code review process:**_ For all changes to the codebase. Peer reviews help identify potential issues, improve code quality, and ensure adherence to coding standards and best practices. By doing this quality assurance is achieved. Continuous improvement is also accomplished by having areas in the code identified for improvement, having a positive impact on the overall codebase health.
 
-_**Configure automated CI/CD pipelines using AWS CodePipeline**_ to automate the build, test, and deployment process. Ensure that every code change triggers automated tests to maintain code quality and reliability.
-Continuous Deployment (CD):
+_**Configure automated CI/CD pipelines using AWS CodePipeline:**_ To automate the build, test, and deployment process. Ensure that every code change triggers automated tests to maintain code quality and reliability. Continuous Integration (CI) is achieved by using AWS CodePipeline to automate the process of integrating code changes into a shared repository, in which developers can identify and correct integration flaws early. Continuous Deployment (CD) is actively implemented by the use of CodePipeline. With this service you are able to model, visualize, and automate the required steps to release
+software to production.
 
-_**Automate deployment**_ to development and production environments using CI/CD pipelines. Deploy changes to development for testing and validation before promoting to production.
-Infrastructure Monitoring:
+_**Automate deployment:**_ to development and production environments using CI/CD pipelines. Deploy changes to development for testing and validation before promoting to production. This enforces risk mitigation by eliminating the chance of introducing issues or bugs that could impact end-users. With infrastructure monitoring, real-time visibility into the performance, status, and health of infrastructure components is provided. By monitoring important metrics, any incident can receive a prompt response so system performance and stability can be maintained.
 
 
 ***
@@ -120,15 +117,51 @@ Corey made an attempt to link our GitHub repository to CodePipeline through the 
 **Error Resolution:** Discovered that trying GitHub v1 first might be a viable approach to evaluate its functionality.
 
 ### **Fourth Day:**
-Unfortunately, a team member notified our shift lead they would no longer available for the duration of the project's future. However there wasn't a need to redistribute assignments, due to lack of follow through on their part. Additionally, it is imperative to note that after configuring Multi-Factor Authentication (MFA) for our users, it is essential to log out of the console, log back in, and proceed with configuring the Command Line Interface (CLI).
+Unfortunately, a team member notified our shift lead they would no longer available for the duration of the project's future. However, there wasn't a need to redistribute assignments, due to lack of follow through on their part. Additionally, it is imperative to note that after configuring Multi-Factor Authentication (MFA) for our users, it is essential to log out of the console, log back in, and proceed with configuring the Command Line Interface (CLI).
 
 During our exploration Angel, encountered the challenge of testing the test index.html file by directly pasting the URL into a browser. Instead of rendering as a webpage within the browser window, the file would download. However, running the command **curl <s3-domain>** continued to display the contents of the test index.html file.
+**Group IAM Policy**
+![IAM Group Policy](https://github.com/Kristinimum/HealthCareNproj/assets/126536824/ed9afc82-187b-438c-9f86-95899b65b7d8)
 
+**Discovered Error** in Policy; _**Resolved**_ by including: "Action": [    	"cloudfront:TagResource"	],
 
+![Updated Policy](https://github.com/Kristinimum/HealthCareNproj/assets/126536824/07357b3c-c911-4321-b3d8-91a467383b64)
 
+_**Throughout this process,**_ we gained insights suggesting that prioritizing the establishment of a functional S3 Static website before implementing a CloudFront distribution would be a more effective strategy. This recommendation was provided by Sam.
 
+**Story 6** involved configuring a Terraform setup for an S3 Bucket in the development environment. Despite its creation, the functionality was compromised.
 
-***
+During discussions between Sam and Angel, it was suggested that the issue might be related to Access Control Lists (ACLs). While ACLs are typically not enabled when building resources in the console, the **aws_s3_bucket_website_configuration** resource in Terraform defaults to enabling ACLs. This hypothesis was tested by initially running the Terraform configuration with only the bucket and objects, confirming that the default "Block public access" setting was still active. Subsequently, the configuration was re-run with the inclusion of **aws_s3_bucket_website_configuration**, leading to speculation regarding a potential conflict between ACLs and the bucket policy.
+
+Angel, drawing from previous experience with functional S3 code from another project, contributed to the troubleshooting process.
+
+Sam's investigation revealed that, before applying the aws_s3_bucket_public_access_block resource with appropriate arguments, attempting to access the site URL in a browser resulted in a **"403 Access" error**. However, upon applying this resource block to the configuration, pasting the URL in the browser prompted a download instead of opening the site. Despite mirroring the settings of a static website created via the console, the one built using Terraform failed to open. Sam emphasized the critical importance of resolving this issue, as the inability to open the site in a browser overshadowed other considerations.
+
+**_This experience underscores the significance of prioritizing key stories to pinpoint areas requiring focused attention._**
+
+While Sam & Angel continued to set up the foundation to our project, fellow team members Courtney & Jim worked on accessing the the index.html file from the Customer's EC2 via the SSM. _**An Error occurred:**_  
+![error for SSM](https://github.com/Kristinimum/HealthCareNproj/assets/126536824/dc57e73a-c96e-40d2-9006-84dc3e525ff0)
+**Resolved:** by a refresh of the console and access was achieved. 
+
+The next challenge regarding the index.html file surrounding identifying the correct path in our Terraform code & S3. _(Resolved on Day 5)_ 
+
+To conclude our fourth day, with deadline was approaching, it was decided to reach out to our mentor to inform them of the progress so far, and update them with roadblocks that played a pertinent part in the delay.
+
+### **Fifth Day:**
+_**Mentor responded:**_
+
+![Response from Customer](https://github.com/Kristinimum/HealthCareNproj/assets/126536824/47866a9e-3733-4f93-99c8-2f9016aa891f)
+
+**Project progression:**
+
+Sam expressed frustration with HashiCorp's documentation practices, highlighting the deprecated website attribute and its replacement with an independent resource block. This transition appears to conflict with AWS's static website hosting provisions, resulting in a **403 access denied error** in the browser, albeit an improvement from the previous behavior of attempting to download the .html file. Despite successful deployment, accessing the site's true URL remains problematic. Sam exhaustively explored various configurations, including bucket policies, ACLs, and public access block configurations, to no avail. Subsequently, Sam shared his s3.tf file with Troy for further examination and troubleshooting.
+
+In response, our mentor suggested adding the **getobject action** to the bucket policy and setting the **content_type** attribute to "text/html" in the **aws_s3_object** resource. Upon realizing the oversight, Angel acknowledged the need for **GetObject** in the original setup but mistakenly deleted other necessary actions.
+
+To conclude our fifth day working on the Website Modernization Project for HealthCare North, during a collaborative discussion that evening, 5 team members, comprising the majority of the remaining 8, convened to address the project's timeline. Following a consensus, it was collectively agreed upon to request a one-week extension. Corey proposed the exploration of additional modules he had identified, anticipating their potential alignment with our project requirements to expedite the completion of several remaining stories. Subsequently, the decision was communicated to the remaining 3 team members.
+![Email to Customer](https://github.com/Kristinimum/HealthCareNproj/assets/126536824/e8ed7f18-00a9-48cb-91ef-f381e8e97c83)
+### **Sixth Day:**
+
 ***
 ## Follow Contributors
 <a name="section-4"></a>
@@ -146,6 +179,6 @@ During our exploration Angel, encountered the challenge of testing the test inde
 
 **This project was completed by:** _Project Manager:_ Kristin Maxwell **along with POD2 members:** Angel Chaidez, Corey Ducre, Samuel Duncan, James Flermeon, Melissa Foster, Courtney Harris, and Jeremy Reid
 
-**Documentation compiled and written by:**  Melissa Foster and Kristin Maxwell
+**Documentation compiled and written by:**  Melissa Foster, Kristin Maxwell, and Jeremy Reid
 
 **Images provided by:** Kristin Maxwell, Samuel Duncan, Corey Ducre, and Melissa Foster
