@@ -10,4 +10,7 @@ Welcome to the documentation for the HealthCare North website modernization proj
 
 This documentation provides a comprehensive guide to the project's workflow, from setting up the development environment to deploying changes to production. By following these guidelines, HealthCare North can achieve a more stable, secure, and scalable website infrastructure, ultimately improving patient communication and operational efficiency.
 
+<!-- toc -->
+- [Section 1](#section-1)
+
 **This project was completed by**: _Project Manager_: Kristin Maxwell along with _POD2 members:_ Angel Chaidez, Corey Ducre, Samuel Duncan, James Flermeon, Melissa Foster, Courtney Harris, and Jeremy Reid
