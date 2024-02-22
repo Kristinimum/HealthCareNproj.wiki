@@ -13,15 +13,11 @@ This documentation provides a comprehensive guide to the project's workflow, fro
 - [Navigating Project Hurdles: Pod2 Documentation](#section-3)
 - [Follow Contributors](#section-4)
 
-
-
 ***
-
 
 ## Workflow Overview
 <a name="section-1"></a>
-
-![MicrosoftTeams-image (6)](https://github.com/Kristinimum/HealthCareNproj/assets/126536824/138c6947-f197-41eb-8125-ab862a5c9a40)
+![Project Overflow](https://github.com/Kristinimum/HealthCareNproj/assets/126536824/a278099c-e0b9-4fed-b309-7c2dc3c1bf02)
 
 The workflow for the HealthCare North website modernization project follows a structured process designed to ensure efficient development, testing, and deployment of changes to the website infrastructure. Below is an overview of the key steps in the workflow: 
 
@@ -79,7 +75,7 @@ Infrastructure Monitoring:
 
 This section provides guidance on navigating the project's structure and offers troubleshooting tips to address common challenges encountered during development and deployment.
 
-**Initial Days:** Introduction to Merge Requests, Pull Request Templates, and Communication Tools
+### **Initial Day:** Introduction to Merge Requests, Pull Request Templates, and Communication Tools
 
 **Permission Challenges**
 Upon logging into the sandbox environment and enabling Multi-Factor Authentication (MFA), the process of creating access keys for utilization in VS Code to execute Terraform for resource provisioning within this account was initiated.
@@ -94,6 +90,40 @@ Upon logging into the sandbox environment and enabling Multi-Factor Authenticati
 Subsequently, an additional set of access keys for local utilization (as opposed to the CLI option) was generated, and the aforementioned steps were repeated. Regrettably, the issue persisted. _**It is important to note:**_ _when a permission policy mandates MFA, this requirement extends to CLI terminals._ Ideally, Terraform should reference the local credentials to determine the sufficiency of permissions to access the remote backend and deploy the requisite resources. Shared credentials are intended for scenarios wherein all team members possess identical credentials. Therefore, while the default location for these credentials is typically **/.aws/credentials** on the local machine, their validity is paramount for successful execution.
 It was determined that each user must update their credentials files by incorporating their new access keys and token with every session to facilitate the usage of Terraform. Consequently, users are required to input their updated access keys and token with each session to access the sandbox environment and employ Terraform through the CLI. As well we discovered that each user must update their credentials files by providing their new access keys and tokens at the start of each session to utilize Terraform. This entails passing in the new access keys and tokens every time a user accesses the sandbox and utilizes Terraform via the CLI.
 
+![AWS Creditial setup 1](https://github.com/Kristinimum/HealthCareNproj/assets/126536824/1294e369-82da-48e5-8f41-5d8e4413898e)
+![AWS Creditial setup 2](https://github.com/Kristinimum/HealthCareNproj/assets/126536824/1e720b25-4b7a-45fe-975a-b979212a42ca)
+![AWS Creditial setup 3](https://github.com/Kristinimum/HealthCareNproj/assets/126536824/46a740f9-1a5c-4fbd-8a28-3a11a2ea8107)
+![AWS Creditial setup 4](https://github.com/Kristinimum/HealthCareNproj/assets/126536824/740bd842-0348-4135-8a75-361afd52f846)
+
+The provision of step-by-step visual guidance by Sam, facilitated other team members in attaining access to the sandbox via their local Command Line Interface (CLI). With Multi-Factor Authentication (MFA) activated and the configuration of the CLI established, it is imperative that the MFA device be acknowledged, and a token from said device must be utilized by each respective user.
+For our team members working on Terraform projects, obtaining temporary access keys and tokens within their default profile is crucial. This becomes especially important as we do not utilize the "shared_credentials_files" or "profile" options within the .tf configuration itself. Here are the methods our team employs to accomplish this:
+
+**Option 1.** Copying the access key, secret key, and token into the default profile in the **~\.aws\credentials file**
+
+**Option 2.** Running  **aws configure**, then passing in the access key and secret key, then adding the token to the credentials file
+
+**Option 3.** Creating a profile with these credentials and then making that the default profile with the command (in PowerShell for Windows users)  **$Env:AWS_PROFILE="<name of profile>**" 
+
+_**Note:**_ Option 3 is an unfavorable option; due to the cumbersome process of unsetting environment variables in Windows, which lacks intuitiveness. However, it's important to note that neglecting to do so will result in environment variables overriding any settings in the credentials file. 
+
+### **Second Day:**
+One team member was unavailable for the duration of the project's future, necessitating the redistribution of tasks among the remaining team members. Despite this setback, we managed to complete 5 stories by the end of the day.
+
+Additionally, while reviewing [existing Terraform documentation,](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/s3_bucket_website_configuration) it came to our attention that the standard **aws_s3_bucket resource** couldn't be utilized. Instead, we discovered that the **aws_s3_bucket_website_configuration** was the correct choice. 
+
+### **Third Day:**
+Customer took the initiative to update permissions, allowing us to view the permissions associated with our IAM Group. This update proved invaluable as it enabled us to double-check permissions, helping us differentiate between permission-related issues and other errors. Notably, certain policies remain set at the OU level, potentially contributing to hidden permission-related issues not apparent in the IAM Group policy.
+
+Furthermore, we realized the importance of utilizing VS Code whenever possible, as the Cloud9 IDE was not enabled in the sandbox environment.
+
+Corey made an attempt to link our GitHub repository to CodePipeline through the console. However, when trying v2 for the Source Provider, an error was encountered.
+
+
+
+
+
+
+
 
 
 ***
@@ -101,7 +131,7 @@ It was determined that each user must update their credentials files by incorpor
 ## Follow Contributors
 <a name="section-4"></a>
 
-![Follow Us_ed](https://github.com/Kristinimum/HealthCareNproj/assets/126536824/d24bd88f-1d6c-4e73-b51b-64577b5e54de)
+![Follow Us_ed3](https://github.com/Kristinimum/HealthCareNproj/assets/126536824/bae785b1-7fbc-41d2-ad14-bd888dd0a0af)
 
 **This project was completed by:** _Project Manager:_ Kristin Maxwell **along with POD2 members:** Angel Chaidez, Corey Ducre, Samuel Duncan, James Flermeon, Melissa Foster, Courtney Harris, and Jeremy Reid
 
