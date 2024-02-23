@@ -24,7 +24,7 @@ The workflow for the HealthCare North website modernization project follows a st
 
 **Development Environment Setup:** Developers set up their local development environments by cloning the GitHub repository and installing necessary dependencies. They work on feature branches to implement changes and improvements to the website.
 
-Developers initiated local environments to with AWS Configuration following these steps provided in our _**Navigating Project Hurdles: Pod2 Documentation Initial Day**_
+Developers initiated local environments to with AWS Configuration following these steps provided in our - [Navigating Project Hurdles: Pod2 Documentation :Initial Day](#section-5)
 
 **Static S3 Website Configuration:** Once changes are implemented and tested locally, they are pushed to the development branch on GitHub. Configuration files for the static S3 website are updated to reflect these changes.
 
@@ -84,7 +84,7 @@ Upon logging into the sandbox environment and enabling Multi-Factor Authenticati
 * An attempt to add a bucket policy that would permit ARN as principal to "list bucket" resulted in another error: **"An error occurred (AccessDenied) when calling the ListBuckets operation: Access Denied".**
 
 Subsequently, an additional set of access keys for local utilization (as opposed to the CLI option) was generated, and the aforementioned steps were repeated. Regrettably, the issue persisted. _**It is important to note:**_ _when a permission policy mandates MFA, this requirement extends to CLI terminals._ Ideally, Terraform should reference the local credentials to determine the sufficiency of permissions to access the remote backend and deploy the requisite resources. Shared credentials are intended for scenarios wherein all team members possess identical credentials. Therefore, while the default location for these credentials is typically **/.aws/credentials** on the local machine, their validity is paramount for successful execution.
-It was determined that each user must update their credentials files by incorporating their new access keys and token with every session to facilitate the usage of Terraform. Consequently, users are required to input their updated access keys and token with each session to access the sandbox environment and employ Terraform through the CLI. As well we discovered that each user must update their credentials files by providing their new access keys and tokens at the start of each session to utilize Terraform. This entails passing in the new access keys and tokens every time a user accesses the sandbox and utilizes Terraform via the CLI.
+It was determined that each user must update their credentials files by incorporating their new access keys and token with every session to facilitate the usage of Terraform. Consequently, users are required to input their updated access keys and token with each session to access the sandbox environment and employ Terraform through the CLI. As well we discovered that each user must update their credentials files by providing their new access keys and tokens at the start of each session to utilize Terraform. This entails passing in the new access keys and tokens every time a user accesses the sandbox and utilizes Terraform via the CLI. <a name="section-5"></a>
 
 ![AWS Creditial setup 1](https://github.com/Kristinimum/HealthCareNproj/assets/126536824/1294e369-82da-48e5-8f41-5d8e4413898e)
 ![AWS Creditial setup 2](https://github.com/Kristinimum/HealthCareNproj/assets/126536824/1e720b25-4b7a-45fe-975a-b979212a42ca)
