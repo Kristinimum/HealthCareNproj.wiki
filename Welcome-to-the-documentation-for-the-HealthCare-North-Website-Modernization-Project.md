@@ -179,7 +179,7 @@ Furthermore, Mel and Sam reviewed the file organization for the **unit_test.py**
 * Corey Ducre- [Project Portfolio](https://medium.com/@corey-ducre) [LinkedIn](https://www.linkedin.com/in/corey-ducre/)
 * Samuel Duncan- [Project Portfolio](https://medium.com/@samuel.p.duncan) [LinkedIn](https://www.linkedin.com/in/samuel-p-duncan/)
 * James Flermeon- [Project Portfolio](https://medium.com/@james.flermoen) [LinkedIn](https://www.linkedin.com/in/jimflermoen/)
-* Mel Foster- [Project Portfolio](https://medium.com/@mel.foster) [LinkedIn](https://www.linkedin.com/in/melissafoster08/)
+* Melissa (Mel) Foster- [Project Portfolio](https://medium.com/@mel.foster) [LinkedIn](https://www.linkedin.com/in/melissafoster08/)
 * Courtney Harris- [Project Porfolio](https://medium.com/@csharrisjax) [LinkedIn](https://www.linkedin.com/in/cortneyshenel/)
 * Kristin Maxwell-[Project Porfolio](https://medium.com/@kristinmaxwell43) [LinkedIn](https://www.linkedin.com/in/kristinmaxwell/)
 * Jeremy Reid- [Project Porfolio](https://medium.com/@jeremyreid757) [LinkedIn](https://www.linkedin.com/in/jeremyreid757/)
