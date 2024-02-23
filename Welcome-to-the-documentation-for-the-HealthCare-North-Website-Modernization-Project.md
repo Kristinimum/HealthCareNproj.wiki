@@ -238,7 +238,7 @@ We temporarily halted the EC2 instance at the behest of the customer, performing
 * Kristin Maxwell-[Project Porfolio](https://medium.com/@kristinmaxwell43) [LinkedIn](https://www.linkedin.com/in/kristinmaxwell/)
 * Jeremy Reid- [Project Porfolio](https://medium.com/@jeremyreid757) [LinkedIn](https://www.linkedin.com/in/jeremyreid757/)
 
-**This project was completed by:** _Project Manager:_ Kristin Maxwell **along with POD2 members:** Angel Chaidez, Corey Ducre, Samuel Duncan, James Flermeon, Melissa Foster, Courtney Harris, and Jeremy Reid
+**This project was completed by:** Project Manager: Kristin Maxwell **along with POD2 members:** Angel Chaidez, Corey Ducre, Samuel Duncan, James Flermeon, Melissa Foster, Courtney Harris, and Jeremy Reid
 
 **Documentation compiled and written by:**  Melissa Foster, Kristin Maxwell, and Jeremy Reid
 
