@@ -218,7 +218,7 @@ Amidst these discussions, Corey diligently continued to refine his portion of Te
 Following the customer's guidance, it is imperative for team members to assess their availability and commit to realistic project goals aligned with the identified minimum requirements. Each team member is encouraged to consider their available "real spare time" for the project and communicate their perspectives on achievable objectives. This collective reflection will inform the team's decision-making process and enable the establishment of realistic project priorities moving forward.
 
 ### **Project Update Day 11:** 
-We temporarily halted the EC2 instance at the behest of the customer, performing the action manually via the console. Corey is diligently allocating his personal time to refine the code, with Samuel offering assistance as required. Concurrently, Kristin, Mel, and Jeremy are actively finalizing all documentation tasks up to the point of completed stories.
+We temporarily halted the EC2 instance at the behest of the customer, performing the action manually via the console. Corey is diligently allocating his personal time to refine the code, with Samuel offering assistance as required. Concurrently, Kristin, Mel, are actively finalizing all documentation tasks up to the point of completed stories. Mel reached out to Jeremy to collaborate on improving the content for the Best Practices section, as unforeseen timing constraints emerged, preventing continued support for Corey.
 
 ### **Project Update Day 12:** 
 
