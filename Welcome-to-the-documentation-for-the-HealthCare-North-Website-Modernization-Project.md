@@ -203,6 +203,31 @@ Corey sought additional assistance with unresolved errors. He discovered the nee
 ![Error Codepipeline](https://github.com/Kristinimum/HealthCareNproj/assets/126536824/87260bf5-2f6e-4de3-8770-63ed27d2894f)
 
 This error occurred in the file **codepipeline_cp.tf** at line 1, within the resource "aws_codepipeline" "Pod2_HCN_Pipeline".
+![Error Codepipeline_Creating](https://github.com/Kristinimum/HealthCareNproj/assets/126536824/a9ed8b24-16ce-43d4-893f-70bc070bf3ee)
+This is the point at which we discovered that version 1 is deprecated in Terraform, despite being available in the console, and our mentor set up a meeting with Corey and Sam to troubleshoot as a group. 
+
+**_Summary of trial/errors/resolution from their collaboration:_**
+
+* The process involves transitioning output from the S3 module to input into the CodePipeline module. This approach allows flexibility as the bucket name may not be known until its creation. Typically, variables are not set in the** main.tf** module file.
+
+* Our mentor instructed Corey to remove variables below the module-codepipeline in the main.tf file, streamlining the CodePipeline to meet minimal version requirements, which include the pipeline name and role_arn. As our code pipeline requires only two stages—deploy and build—to deploy the **index.html** from the repository, Terraform apply or plan stages are unnecessary.
+
+* Key components include defining the deploy stage with considerations for GitHub versions and specifying the version run in the CodePipeline configuration file. The provider is identified as **CodeStarSourceConnection**, and critical details such as the source address for the **index.html** file and the S3 bucket configuration are delineated in the** dev-app.tfvars** file.
+
+* The bare minimum pipeline involves pulling code from the source, zipping up index.html and error.html, and deploying them to the S3 bucket across two stages. Documentation clarity was sought regarding the provider, eventually determining it to be S3 with AWS as the owner.
+
+* Special attention is required when integrating CodeStar values with GitHub, and running the Terraform plan command is essential to validate the configuration.
+
+![Summary Image 1](https://github.com/Kristinimum/HealthCareNproj/assets/126536824/0bed47cc-9278-4737-a9e8-2397631a3885)
+* Received an error once running **apply** command
+![Error running apply](https://github.com/Kristinimum/HealthCareNproj/assets/126536824/b1692fb1-8def-4660-9357-1017f56f99e4)
+* **Error: No default variable in default value of variables_cp.tf file.**
+![variable](https://github.com/Kristinimum/HealthCareNproj/assets/126536824/f78b9849-a376-41b2-91d6-eb3d5c4756b5)
+* Implemented passing the CodeStar variable into the child module to assess functionality without transmitting it to the GitHub repository. To execute, utilize the following command: **terraform apply -var-file=”dev-app.tfvars” -var=”createdBy=c_ducre”**
+
+
+
+
 
 
 ### **Project Update Day 10:** 
@@ -232,7 +257,7 @@ We temporarily halted the EC2 instance at the behest of the customer, performing
 * Samuel Duncan- [Project Portfolio](https://medium.com/@samuel.p.duncan) [LinkedIn](https://www.linkedin.com/in/samuel-p-duncan/)
 * James Flermeon- [Project Portfolio](https://medium.com/@james.flermoen) [LinkedIn](https://www.linkedin.com/in/jimflermoen/)
 * Melissa (Mel) Foster- [Project Portfolio](https://medium.com/@mel.foster) [LinkedIn](https://www.linkedin.com/in/melissafoster08/) [GitHub](https://github.com/mel-foster)
-* Courtney Harris- [Project Porfolio](https://medium.com/@csharrisjax) [LinkedIn](https://www.linkedin.com/in/cortneyshenel/)
+* Courtney Harris- [Project Porfolio](https://medium.com/@csharrisjax) [LinkedIn](https://www.linkedin.com/in/cortneyshenel/) [GitHub](https://github.com/csharrisjax)
 * Kristin Maxwell-[Project Porfolio](https://medium.com/@kristinmaxwell43) [LinkedIn](https://www.linkedin.com/in/kristinmaxwell/)
 * Jeremy Reid- [Project Porfolio](https://medium.com/@jeremyreid757) [LinkedIn](https://www.linkedin.com/in/jeremyreid757/)
 
