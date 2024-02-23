@@ -265,8 +265,8 @@ We are presently engaged in updating the CodePipeline Terraform code. Team membe
 ![Follow Us_ed3](https://github.com/Kristinimum/HealthCareNproj/assets/126536824/bae785b1-7fbc-41d2-ad14-bd888dd0a0af)
 
 * Angel Chaidez- [Project Portfolio](https://medium.com/@angelomarchaidez) [LinkedIn](https://www.linkedin.com/in/angel-chaidez-23722645/) [GitHub](https://github.com/AngelChaidez)
-* Corey Ducre- [Project Portfolio](https://medium.com/@corey-ducre) [LinkedIn](https://www.linkedin.com/in/corey-ducre/)
-* Samuel Duncan- [Project Portfolio](https://medium.com/@samuel.p.duncan) [LinkedIn](https://www.linkedin.com/in/samuel-p-duncan/)
+* Corey Ducre- [Project Portfolio](https://medium.com/@corey-ducre) [LinkedIn](https://www.linkedin.com/in/corey-ducre/) [GitHub](https://github.com/Xabiere-Designs)
+* Samuel Duncan- [Project Portfolio](https://medium.com/@samuel.p.duncan) [LinkedIn](https://www.linkedin.com/in/samuel-p-duncan/) [GitHub](https://github.com/DuncanB112P)
 * James Flermeon- [Project Portfolio](https://medium.com/@james.flermoen) [LinkedIn](https://www.linkedin.com/in/jimflermoen/)
 * Melissa (Mel) Foster- [Project Portfolio](https://medium.com/@mel.foster) [LinkedIn](https://www.linkedin.com/in/melissafoster08/) [GitHub](https://github.com/mel-foster)
 * Courtney Harris- [Project Porfolio](https://medium.com/@csharrisjax) [LinkedIn](https://www.linkedin.com/in/cortneyshenel/) [GitHub](https://github.com/csharrisjax)
