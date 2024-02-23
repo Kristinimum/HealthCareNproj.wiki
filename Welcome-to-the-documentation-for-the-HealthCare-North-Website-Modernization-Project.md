@@ -17,7 +17,6 @@ This documentation provides a comprehensive guide to the project's workflow, fro
 
 ## Workflow Overview
 <a name="section-1"></a>
-![Project Overflow](https://github.com/Kristinimum/HealthCareNproj/assets/126536824/a278099c-e0b9-4fed-b309-7c2dc3c1bf02)
 
 The workflow for the HealthCare North website modernization project follows a structured process designed to ensure efficient development, testing, and deployment of changes to the website infrastructure. Below is an overview of the key steps in the workflow: 
 
@@ -257,7 +256,7 @@ Following the customer's guidance, it is imperative for team members to assess t
 We temporarily halted the EC2 instance at the behest of the customer, performing the action manually via the console. Corey is meticulously allocating his personal time to refine the code, with Samuel offering assistance as required. Concurrently, Kristin, Mel, are actively finalizing all documentation tasks up to the point of completed stories. Mel reached out to Jeremy to collaborate on improving the content for the Best Practices section, as unforeseen timing constraints emerged, preventing his continued support in aiding Corey.
 
 ### **Project Update Day 12:** 
-
+We are presently engaged in updating the CodePipeline Terraform code. Team members are actively reviewing their respective portions and working towards ensuring the pipeline functions as expected
 
 ***
 ## Follow Contributors
