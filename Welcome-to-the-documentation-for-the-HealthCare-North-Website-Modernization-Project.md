@@ -103,12 +103,12 @@ For our team members working on Terraform projects, obtaining temporary access k
 
 _**Note:**_ Option 3 is an unfavorable option; due to the cumbersome process of unsetting environment variables in Windows, which lacks intuitiveness. However, it's important to note that neglecting to do so will result in environment variables overriding any settings in the credentials file. 
 
-### **Day 2:**
+### **Project Progress Update Day 2:**
 One team member was unavailable for the duration of the project's future, necessitating the redistribution of tasks among the remaining team members. Despite this setback, we managed to complete 5 stories by the end of the day.
 
 Additionally, while reviewing [existing Terraform documentation,](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/s3_bucket_website_configuration) it came to our attention that the standard **aws_s3_bucket resource** couldn't be utilized. Instead, we discovered that the **aws_s3_bucket_website_configuration** was the correct choice. 
 
-### **Day 3:**
+### **Project Progress Update Day 3:**
 Customer took the initiative to update permissions, allowing us to view the permissions associated with our IAM Group. This update proved invaluable as it enabled us to double-check permissions, helping us differentiate between permission-related issues and other errors. Notably, certain policies remain set at the OU level, potentially contributing to hidden permission-related issues not apparent in the IAM Group policy. Furthermore, we realized the importance of utilizing VS Code whenever possible, as the Cloud9 IDE was not enabled in the sandbox environment.
 
 Corey made an attempt to link our GitHub repository to CodePipeline through the console. However, when trying v2 for the Source Provider, an error was encountered.
@@ -116,7 +116,7 @@ Corey made an attempt to link our GitHub repository to CodePipeline through the 
 ![Corey Error](https://github.com/Kristinimum/HealthCareNproj/assets/126536824/337f5186-0d52-4727-b43a-e1ce105c1625)
 **Error Resolution:** Discovered that trying GitHub v1 first might be a viable approach to evaluate its functionality.
 
-### **Day 4:**
+### **Project Progress Update Day 4:**
 Unfortunately, a team member notified our shift lead they would no longer available for the duration of the project's future. However, there wasn't a need to redistribute assignments, due to lack of follow through on their part. Additionally, it is imperative to note that after configuring Multi-Factor Authentication (MFA) for our users, it is essential to log out of the console, log back in, and proceed with configuring the Command Line Interface (CLI).
 
 During our exploration Angel, encountered the challenge of testing the test index.html file by directly pasting the URL into a browser. Instead of rendering as a webpage within the browser window, the file would download. However, running the command **curl <s3-domain>** continued to display the contents of the test index.html file.
@@ -147,7 +147,7 @@ The next challenge regarding the index.html file surrounding identifying the cor
 
 To conclude our fourth day, with deadline was approaching, it was decided to reach out to our mentor to inform them of the progress so far, and update them with roadblocks that played a pertinent part in the delay.
 
-### **Day 5:**
+### **Project Progress Update Day 5:**
 _**Mentor responded:**_
 
 ![Response from Customer](https://github.com/Kristinimum/HealthCareNproj/assets/126536824/47866a9e-3733-4f93-99c8-2f9016aa891f)
@@ -161,7 +161,7 @@ In response, our mentor suggested adding the **getobject action** to the bucket 
 To conclude our fifth day working on the Website Modernization Project for HealthCare North, during a collaborative discussion that evening, 5 team members, comprising the majority of the remaining 8, convened to address the project's timeline. Following a consensus, it was collectively agreed upon to request a one-week extension. Corey proposed the exploration of additional modules he had identified, anticipating their potential alignment with our project requirements to expedite the completion of several remaining stories. Subsequently, the decision was communicated to the remaining 3 team members.
 ![Email to Customer](https://github.com/Kristinimum/HealthCareNproj/assets/126536824/e8ed7f18-00a9-48cb-91ef-f381e8e97c83)
 
-### **Day 6:**
+### **Project Progress Update Day 6:**
 A reminder was issued to utilize SCRUM cards, which were initially employed by the team for approximately one day.
 
 Despite this reminder, several team members continued to face challenges with MFA tokens. In response, Sam created instructional images and provided clarification: Terraform operates using the default configuration profile. Working under a temporary profile renders Terraform ineffective for creating resources in the account. To address this, one could potentially change the default profile to the temporary one (not recommended). Alternatively, and as Sam personally recommended, one could modify the credentials in the default profile to the session credentials for the sandbox account. However, it is crucial to ensure that access keys for the personal account are stored elsewhere beforehand, enabling the reversion of the default profile to the personal account later on.
@@ -185,7 +185,7 @@ Sam affirmed the objectives, emphasizing the need to ensure that any modificatio
 
 Wrapping up our sixth day we clarified that if you logged out or closed the terminal session previously, your access keys from earlier may no longer be valid. In such cases, you would need to repeat the process to obtain new access keys and tokens. We also received a response from the Customer allowing us to have an extension. With this knowledge in hand, our team regrouped and reassigned tasks for the team members with availability to work towards completion.  
 
-### **Day 7:**
+### **Project Progress Update Day 7:**
 With our foundation built, we were left with a team member working on the core section surrounding CodePipeline. Corey encountered an issue with Terraform attempting to create new roles and policies. The errors he encountered indicated** access denied issues while creating IAM roles and policies for the CodePipelineServiceRole.**
 
 ![Corey Error on Saturday](https://github.com/Kristinimum/HealthCareNproj/assets/126536824/4776a34e-c777-4afb-a40d-228e6f30f640)
@@ -194,10 +194,10 @@ Our mentor provided guidance, noting that the code was configured to create role
 
 Meanwhile, Sam proposed a plan for transitioning from the development to production environment in response to Jeremy's interest in working on story 12. The plan involved renaming the Terraform folder to **"Terraform-dev"** and creating a new folder for **"Terraform-prod."** All contents of the dev folder were to be copied to the prod folder, with the exception of the lock file. Additionally, Sam recommended manually creating a new S3 bucket and DynamoDB table for storing tfstate files in the sandbox account console, as attempting this with Terraform proved inefficient. He outlined specific changes needed in the production configuration, including updating backend blocks and bucket names. Once successful in the sandbox, a pull request was to be submitted to add these changes to the GitHub repo.
 
-### **Day 8:** 
+### **Project Progress Update Day 8:** 
 Corey continued to encounter issues with IAM roles. Our mentor identified that the permissions error was related to assuming the role and suggested that CodePipeline should be assuming the role, not the user. He recommended commenting out the role assumption in the provider block and testing again. Corey persisted in encountering the same error despite various attempts to resolve it. 
 
-### **Day 9:** 
+### **Project Progress Update Day 9:** 
 
 Corey sought additional assistance with unresolved errors. He discovered the need to make modifications to the pipeline **role_arn**, and after encountering a constraint related to the length of a map in my stage 1:
 
@@ -205,7 +205,26 @@ Corey sought additional assistance with unresolved errors. He discovered the nee
 ![Error Codepipeline](https://github.com/Kristinimum/HealthCareNproj/assets/126536824/87260bf5-2f6e-4de3-8770-63ed27d2894f)
 
 This error occurred in the file **codepipeline_cp.tf** at line 1, within the resource "aws_codepipeline" "Pod2_HCN_Pipeline".
- 
+
+
+### **Project Progress Update Day 10:** 
+
+Certainly, here's the updated documentation with the inclusion of Corey's efforts and Mel & Kristin's contributions:
+
+Upon consultation with the customer, the question was posed: "At this juncture, what constitutes the minimum viable product required by the customer?" This inquiry aimed to align project timelines with the availability of team members actively engaged in project tasks, who are currently prioritizing project commitments over other pursuits such as job searching or personal responsibilities.
+
+The customer's response outlined the minimum viable product as follows: "At a bare minimum, the CloudFront component can be omitted. The primary focus should be on establishing a pipeline with a build phase that deploys to the main S3 bucket. This deployment process could involve either directing the deployment to the development bucket for visual inspection followed by manual approval for the production bucket, or integrating a build phase that includes testing before pushing to the production bucket."
+
+Amidst these discussions, Corey diligently continued to refine his portion of Terraform codes, ensuring alignment with the project requirements and customer expectations. Meanwhile, Mel and Kristin proactively gathered troubleshooting insights from Teams discussions, preparing to incorporate them into the Wiki Documentation to facilitate knowledge sharing and enhance project collaboration.
+
+Following the customer's guidance, it is imperative for team members to assess their availability and commit to realistic project goals aligned with the identified minimum requirements. Each team member is encouraged to consider their available "real spare time" for the project and communicate their perspectives on achievable objectives. This collective reflection will inform the team's decision-making process and enable the establishment of realistic project priorities moving forward.
+
+### **Project Progress Update Day 11:** 
+We temporarily halted the EC2 instance at the behest of the customer, performing the action manually via the console. Corey is diligently allocating his personal time to refine the code, with Samuel offering assistance as required. Concurrently, Kristin, Mel, and Jeremy are actively finalizing all documentation tasks up to the point of completed stories.
+
+### **Project Progress Update Day 12:** 
+
+
 ***
 ## Follow Contributors
 <a name="section-4"></a>
