@@ -229,11 +229,11 @@ We temporarily halted the EC2 instance at the behest of the customer, performing
 
 ![Follow Us_ed3](https://github.com/Kristinimum/HealthCareNproj/assets/126536824/bae785b1-7fbc-41d2-ad14-bd888dd0a0af)
 
-* Angel Chaidez- [Project Portfolio](https://medium.com/@angelomarchaidez) [LinkedIn](https://www.linkedin.com/in/angel-chaidez-23722645/)
+* Angel Chaidez- [Project Portfolio](https://medium.com/@angelomarchaidez) [LinkedIn](https://www.linkedin.com/in/angel-chaidez-23722645/) [GitHub](https://github.com/AngelChaidez)
 * Corey Ducre- [Project Portfolio](https://medium.com/@corey-ducre) [LinkedIn](https://www.linkedin.com/in/corey-ducre/)
 * Samuel Duncan- [Project Portfolio](https://medium.com/@samuel.p.duncan) [LinkedIn](https://www.linkedin.com/in/samuel-p-duncan/)
 * James Flermeon- [Project Portfolio](https://medium.com/@james.flermoen) [LinkedIn](https://www.linkedin.com/in/jimflermoen/)
-* Melissa (Mel) Foster- [Project Portfolio](https://medium.com/@mel.foster) [LinkedIn](https://www.linkedin.com/in/melissafoster08/)
+* Melissa (Mel) Foster- [Project Portfolio](https://medium.com/@mel.foster) [LinkedIn](https://www.linkedin.com/in/melissafoster08/) [GitHub](https://github.com/mel-foster)
 * Courtney Harris- [Project Porfolio](https://medium.com/@csharrisjax) [LinkedIn](https://www.linkedin.com/in/cortneyshenel/)
 * Kristin Maxwell-[Project Porfolio](https://medium.com/@kristinmaxwell43) [LinkedIn](https://www.linkedin.com/in/kristinmaxwell/)
 * Jeremy Reid- [Project Porfolio](https://medium.com/@jeremyreid757) [LinkedIn](https://www.linkedin.com/in/jeremyreid757/)
@@ -242,4 +242,4 @@ We temporarily halted the EC2 instance at the behest of the customer, performing
 
 **Documentation compiled and written by:**  Melissa Foster, Kristin Maxwell, and Jeremy Reid
 
-**Images provided by:** Kristin Maxwell, Samuel Duncan, Corey Ducre, and Melissa Foster
+**Images provided by:** Kristin Maxwell, Samuel Duncan, Corey Ducre, and edited by: Melissa Foster
