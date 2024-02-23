@@ -230,6 +230,16 @@ This is the point at which we discovered that version 1 is deprecated in Terrafo
 
 
 
+
+**Key Suggestions to move forward with the project: **
+* It is recommended to save the current code in a separate local file as a precautionary measure.
+* Transfer all variables from the tfvars file to the variables file within your codepipeline module, excluding the codestar credentials variable.
+* Continue troubleshooting the correct method for passing the codestar credentials variable.
+* Once the variables have been adjusted, consider removing the arn role from the codepipeline_cp.tf file and add a comment indicating that it will be included in the tfvars file. This allows for pushing the changes to GitHub, enabling team members to test the tfvars approach in their local environments.
+
+The overall meeting highlighted the complexity of collaborative coding, requiring the provision of codepipeline arn in multiple files, alongside codestar connector credentials in both .tfvars and variables_cp.tf files. 
+![Terraform apply command](https://github.com/Kristinimum/HealthCareNproj/assets/126536824/6b772301-9dec-4c40-b36d-7c387d06ad3a)
+
 ### **Project Update Day 10:** 
 
 Upon consultation with the customer, the question was posed: "At this juncture, what constitutes the minimum viable product required by the customer?" This inquiry aimed to align project timelines with the availability of team members actively engaged in project tasks, who are currently prioritizing project commitments over other pursuits such as job searching or personal responsibilities.
