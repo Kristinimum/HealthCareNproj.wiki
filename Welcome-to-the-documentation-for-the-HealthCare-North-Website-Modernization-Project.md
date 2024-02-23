@@ -117,7 +117,7 @@ Corey made an attempt to link our GitHub repository to CodePipeline through the 
 **Error Resolution:** Discovered that trying GitHub v1 first might be a viable approach to evaluate its functionality.
 
 ### **Project Update Day 4:**
-Unfortunately, a team member notified our shift lead they would no longer available for the duration of the project's future. However, there wasn't a need to redistribute assignments, due to lack of follow through on their part. Additionally, it is imperative to note that after configuring Multi-Factor Authentication (MFA) for our users, it is essential to log out of the console, log back in, and proceed with configuring the Command Line Interface (CLI).
+Unfortunately, a team member notified our shift lead they would no longer be available for the duration of the project's future. However, there wasn't a need to redistribute assignments, due to lack of follow through on their part. Additionally, it is imperative to note that after configuring Multi-Factor Authentication (MFA) for our users, it is essential to log out of the console, log back in, and proceed with configuring the Command Line Interface (CLI).
 
 During our exploration Angel, encountered the challenge of testing the test index.html file by directly pasting the URL into a browser. Instead of rendering as a webpage within the browser window, the file would download. However, running the command **curl <s3-domain>** continued to display the contents of the test index.html file.
 **Group IAM Policy**
@@ -145,7 +145,7 @@ While Sam & Angel continued to set up the foundation to our project, fellow team
 
 The next challenge regarding the index.html file surrounding identifying the correct path in our Terraform code & S3. _(Resolved on Day 5)_ 
 
-To conclude our fourth day, with deadline was approaching, it was decided to reach out to our mentor to inform them of the progress so far, and update them with roadblocks that played a pertinent part in the delay.
+To conclude our fourth day, with the deadline approaching, it was decided to reach out to our mentor to inform them of the progress so far, and update them with roadblocks that played a pertinent part in the delay.
 
 ### **Project Update Day 5:**
 _**Mentor responded:**_
