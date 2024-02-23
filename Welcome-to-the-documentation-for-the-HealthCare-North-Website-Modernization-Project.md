@@ -206,7 +206,7 @@ This error occurred in the file **codepipeline_cp.tf** at line 1, within the res
 ![Error Codepipeline_Creating](https://github.com/Kristinimum/HealthCareNproj/assets/126536824/a9ed8b24-16ce-43d4-893f-70bc070bf3ee)
 This is the point at which we discovered that version 1 is deprecated in Terraform, despite being available in the console, and our mentor set up a meeting with Corey and Sam to troubleshoot as a group. 
 
-**_Summary of trial/errors/resolution from their collaboration:_**
+**_Key Snippets of trial/errors/resolution from collaboration:_**
 
 * The process involves transitioning output from the S3 module to input into the CodePipeline module. This approach allows flexibility as the bucket name may not be known until its creation. Typically, variables are not set in the** main.tf** module file.
 
@@ -224,6 +224,8 @@ This is the point at which we discovered that version 1 is deprecated in Terrafo
 * **Error: No default variable in default value of variables_cp.tf file.**
 ![variable](https://github.com/Kristinimum/HealthCareNproj/assets/126536824/f78b9849-a376-41b2-91d6-eb3d5c4756b5)
 * Implemented passing the CodeStar variable into the child module to assess functionality without transmitting it to the GitHub repository. To execute, utilize the following command: **terraform apply -var-file=”dev-app.tfvars” -var=”createdBy=c_ducre”**
+
+
 
 
 
