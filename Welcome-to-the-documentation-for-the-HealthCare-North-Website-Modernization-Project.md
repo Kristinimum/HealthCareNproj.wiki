@@ -24,7 +24,7 @@ The workflow for the HealthCare North website modernization project follows a st
 
 **Development Environment Setup:** Developers set up their local development environments by cloning the GitHub repository and installing necessary dependencies. They work on feature branches to implement changes and improvements to the website.
 
-Developers initiated local environments to with AWS Configuration following these steps: [MEL NEEDS TO ADD BACK IN STEPS]
+Developers initiated local environments to with AWS Configuration following these steps provided in our _**Navigating Project Hurdles: Pod2 Documentation Initial Day**_
 
 **Static S3 Website Configuration:** Once changes are implemented and tested locally, they are pushed to the development branch on GitHub. Configuration files for the static S3 website are updated to reflect these changes.
 
