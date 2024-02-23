@@ -103,12 +103,12 @@ For our team members working on Terraform projects, obtaining temporary access k
 
 _**Note:**_ Option 3 is an unfavorable option; due to the cumbersome process of unsetting environment variables in Windows, which lacks intuitiveness. However, it's important to note that neglecting to do so will result in environment variables overriding any settings in the credentials file. 
 
-### **Second Day:**
+### **Day 2:**
 One team member was unavailable for the duration of the project's future, necessitating the redistribution of tasks among the remaining team members. Despite this setback, we managed to complete 5 stories by the end of the day.
 
 Additionally, while reviewing [existing Terraform documentation,](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/s3_bucket_website_configuration) it came to our attention that the standard **aws_s3_bucket resource** couldn't be utilized. Instead, we discovered that the **aws_s3_bucket_website_configuration** was the correct choice. 
 
-### **Third Day:**
+### **Day 3:**
 Customer took the initiative to update permissions, allowing us to view the permissions associated with our IAM Group. This update proved invaluable as it enabled us to double-check permissions, helping us differentiate between permission-related issues and other errors. Notably, certain policies remain set at the OU level, potentially contributing to hidden permission-related issues not apparent in the IAM Group policy. Furthermore, we realized the importance of utilizing VS Code whenever possible, as the Cloud9 IDE was not enabled in the sandbox environment.
 
 Corey made an attempt to link our GitHub repository to CodePipeline through the console. However, when trying v2 for the Source Provider, an error was encountered.
@@ -116,7 +116,7 @@ Corey made an attempt to link our GitHub repository to CodePipeline through the 
 ![Corey Error](https://github.com/Kristinimum/HealthCareNproj/assets/126536824/337f5186-0d52-4727-b43a-e1ce105c1625)
 **Error Resolution:** Discovered that trying GitHub v1 first might be a viable approach to evaluate its functionality.
 
-### **Fourth Day:**
+### **Day 4:**
 Unfortunately, a team member notified our shift lead they would no longer available for the duration of the project's future. However, there wasn't a need to redistribute assignments, due to lack of follow through on their part. Additionally, it is imperative to note that after configuring Multi-Factor Authentication (MFA) for our users, it is essential to log out of the console, log back in, and proceed with configuring the Command Line Interface (CLI).
 
 During our exploration Angel, encountered the challenge of testing the test index.html file by directly pasting the URL into a browser. Instead of rendering as a webpage within the browser window, the file would download. However, running the command **curl <s3-domain>** continued to display the contents of the test index.html file.
@@ -147,7 +147,7 @@ The next challenge regarding the index.html file surrounding identifying the cor
 
 To conclude our fourth day, with deadline was approaching, it was decided to reach out to our mentor to inform them of the progress so far, and update them with roadblocks that played a pertinent part in the delay.
 
-### **Fifth Day:**
+### **Day 5:**
 _**Mentor responded:**_
 
 ![Response from Customer](https://github.com/Kristinimum/HealthCareNproj/assets/126536824/47866a9e-3733-4f93-99c8-2f9016aa891f)
@@ -160,15 +160,52 @@ In response, our mentor suggested adding the **getobject action** to the bucket 
 
 To conclude our fifth day working on the Website Modernization Project for HealthCare North, during a collaborative discussion that evening, 5 team members, comprising the majority of the remaining 8, convened to address the project's timeline. Following a consensus, it was collectively agreed upon to request a one-week extension. Corey proposed the exploration of additional modules he had identified, anticipating their potential alignment with our project requirements to expedite the completion of several remaining stories. Subsequently, the decision was communicated to the remaining 3 team members.
 ![Email to Customer](https://github.com/Kristinimum/HealthCareNproj/assets/126536824/e8ed7f18-00a9-48cb-91ef-f381e8e97c83)
-### **Sixth Day:**
+
+### **Day 6:**
 A reminder was issued to utilize SCRUM cards, which were initially employed by the team for approximately one day.
 
 Despite this reminder, several team members continued to face challenges with MFA tokens. In response, Sam created instructional images and provided clarification: Terraform operates using the default configuration profile. Working under a temporary profile renders Terraform ineffective for creating resources in the account. To address this, one could potentially change the default profile to the temporary one (not recommended). Alternatively, and as Sam personally recommended, one could modify the credentials in the default profile to the session credentials for the sandbox account. However, it is crucial to ensure that access keys for the personal account are stored elsewhere beforehand, enabling the reversion of the default profile to the personal account later on.
 
 Furthermore, Mel and Sam reviewed the file organization for the **unit_test.py** file. Through testing, they determined that the **unit_test.py** file needed to be placed in the files folder alongside the 'www' files within the Terraform file structure.
 
-![unit_test](https://github.com/Kristinimum/HealthCareNproj/assets/126536824/3e56ae64-4827-4ee2-8feb-5afe4b707820)
+![unit test](https://github.com/Kristinimum/HealthCareNproj/assets/126536824/28c01e96-62f9-4db9-b957-7a2d10f8fe7b)
 
+The bucket policy underwent revision to designate the Cloudfront service as the principal, ensuring that end-users no longer accessed the bucket directly. Additionally, all configurations were restructured into modules to facilitate seamless integration with CodePipeline modules. 
+Several team members, including Mel, Sam, and Angel, collaborated on enhancing the functionality of the **unit_test.py** file to ensure proper traversal.
+
+Angel outlined the objectives as follows:
+
+1. Traverse and locate the index.html file.
+2. Validate that the title of the website meets our criteria.
+3. Matches our criteria.
+
+Sam affirmed the objectives, emphasizing the need to ensure that any modifications to the **index.html** file are accurately detected. He noted that the previous implementation consistently returned a positive result regardless of changes made. Angel elaborated on the process, explaining that the operating system facilitated the search and traversal. Once inside the index.html file, comparisons were made against the predefined criteria.
+
+![adding the traverse](https://github.com/Kristinimum/HealthCareNproj/assets/126536824/46453767-d15a-4260-8588-b9e02fdf5255)
+
+Wrapping up our sixth day we clarified that if you logged out or closed the terminal session previously, your access keys from earlier may no longer be valid. In such cases, you would need to repeat the process to obtain new access keys and tokens. We also received a response from the Customer allowing us to have an extension. With this knowledge in hand, our team regrouped and reassigned tasks for the team members with availability to work towards completion.  
+
+### **Day 7:**
+With our foundation built, we were left with a team member working on the core section surrounding CodePipeline. Corey encountered an issue with Terraform attempting to create new roles and policies. The errors he encountered indicated** access denied issues while creating IAM roles and policies for the CodePipelineServiceRole.**
+
+![Corey Error on Saturday](https://github.com/Kristinimum/HealthCareNproj/assets/126536824/4776a34e-c777-4afb-a40d-228e6f30f640)
+
+Our mentor provided guidance, noting that the code was configured to create roles instead of using existing ones. He suggested either hardcoding the ARNs or using a data block. He also advised Corey that there was no need to import roles and recommended using the **role_arn** argument when creating **CodePipeline resources**.
+
+Meanwhile, Sam proposed a plan for transitioning from the development to production environment in response to Jeremy's interest in working on story 12. The plan involved renaming the Terraform folder to **"Terraform-dev"** and creating a new folder for **"Terraform-prod."** All contents of the dev folder were to be copied to the prod folder, with the exception of the lock file. Additionally, Sam recommended manually creating a new S3 bucket and DynamoDB table for storing tfstate files in the sandbox account console, as attempting this with Terraform proved inefficient. He outlined specific changes needed in the production configuration, including updating backend blocks and bucket names. Once successful in the sandbox, a pull request was to be submitted to add these changes to the GitHub repo.
+
+### **Day 8:** 
+Corey continued to encounter issues with IAM roles. Our mentor identified that the permissions error was related to assuming the role and suggested that CodePipeline should be assuming the role, not the user. He recommended commenting out the role assumption in the provider block and testing again. Corey persisted in encountering the same error despite various attempts to resolve it. 
+
+### **Day 9:** 
+
+Corey sought additional assistance with unresolved errors. He discovered the need to make modifications to the pipeline **role_arn**, and after encountering a constraint related to the length of a map in my stage 1:
+
+![Creating Codepipeline](https://github.com/Kristinimum/HealthCareNproj/assets/126536824/f0113062-cfd0-4940-9921-2b21e582f34b)
+![Error Codepipeline](https://github.com/Kristinimum/HealthCareNproj/assets/126536824/87260bf5-2f6e-4de3-8770-63ed27d2894f)
+
+This error occurred in the file **codepipeline_cp.tf** at line 1, within the resource "aws_codepipeline" "Pod2_HCN_Pipeline".
+ 
 ***
 ## Follow Contributors
 <a name="section-4"></a>
