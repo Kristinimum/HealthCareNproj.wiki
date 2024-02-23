@@ -207,8 +207,6 @@ This error occurred in the file **codepipeline_cp.tf** at line 1, within the res
 
 ### **Project Update Day 10:** 
 
-Certainly, here's the updated documentation with the inclusion of Corey's efforts and Mel & Kristin's contributions:
-
 Upon consultation with the customer, the question was posed: "At this juncture, what constitutes the minimum viable product required by the customer?" This inquiry aimed to align project timelines with the availability of team members actively engaged in project tasks, who are currently prioritizing project commitments over other pursuits such as job searching or personal responsibilities.
 
 The customer's response outlined the minimum viable product as follows: "At a bare minimum, the CloudFront component can be omitted. The primary focus should be on establishing a pipeline with a build phase that deploys to the main S3 bucket. This deployment process could involve either directing the deployment to the development bucket for visual inspection followed by manual approval for the production bucket, or integrating a build phase that includes testing before pushing to the production bucket."
