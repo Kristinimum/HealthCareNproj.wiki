@@ -231,7 +231,8 @@ This is the point at which we discovered that version 1 is deprecated in Terrafo
 
 
 
-**Key Suggestions to move forward with the project: **
+**Key Suggestions to move forward with the project:**
+
 * It is recommended to save the current code in a separate local file as a precautionary measure.
 * Transfer all variables from the tfvars file to the variables file within your codepipeline module, excluding the codestar credentials variable.
 * Continue troubleshooting the correct method for passing the codestar credentials variable.
