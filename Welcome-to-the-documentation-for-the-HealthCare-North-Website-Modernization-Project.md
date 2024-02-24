@@ -34,9 +34,9 @@ Developers initiated local environments to with AWS Configuration following thes
 
 **Manual Approval for Production Deployment:** Once changes are validated in the development environment, a manual approval step is triggered in the CI/CD pipeline before deployment to the production environment. This ensures that changes are reviewed and approved by stakeholders before going live.
 
-Deployment to Production: Upon approval, changes are deployed to the production environment using the CI/CD pipeline. The website is updated with the latest changes, and users can access the updated content securely over HTTPS via AWS CloudFront.
+**Deployment to Production:** Upon approval, changes are deployed to the production environment using the CI/CD pipeline. The website is updated with the latest changes, and users can access the updated content securely over HTTPS via AWS CloudFront.
 
-Monitoring and Maintenance: Following deployment, the website is monitored for any issues or performance concerns. Regular maintenance tasks, such as updating dependencies or optimizing configurations, are performed to ensure the continued reliability and security of the website infrastructure.
+**Monitoring and Maintenance:** Following deployment, the website is monitored for any issues or performance concerns. Regular maintenance tasks, such as updating dependencies or optimizing configurations, are performed to ensure the continued reliability and security of the website infrastructure.
 
 By following this workflow, HealthCare North can effectively manage changes to their website infrastructure, ensure adherence to best practices, and maintain a reliable and secure communication channel for patients and stakeholders.
 
