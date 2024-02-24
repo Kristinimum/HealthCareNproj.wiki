@@ -258,6 +258,9 @@ We temporarily halted the EC2 instance at the behest of the customer, performing
 ### **Project Update Day 12:** 
 We are presently engaged in updating the CodePipeline Terraform code. Team members are actively reviewing their respective portions and working towards ensuring the pipeline functions as expected.
 
+### **Project Update Day 13:** 
+[NEED UPDATE]
+
 ***
 ## Follow Contributors
 <a name="section-4"></a>
